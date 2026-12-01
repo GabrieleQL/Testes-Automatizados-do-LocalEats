@@ -1,7 +1,7 @@
 import re
 from playwright.sync_api import Page, expect
 
-
+# Responsável: Gabriele de Quadros Lapischies
 def test_finalizar_pedido(page: Page) -> None:
     page.goto("https://local-eats-unisenac.vercel.app/static/login.html")
     page.get_by_role("textbox", name="teste@teste.com").fill("heber@gmail.com")
@@ -14,7 +14,7 @@ def test_finalizar_pedido(page: Page) -> None:
     
     expect(page.get_by_role("heading", name="Pedido Realizado!")).to_be_visible()
 
-
+# Responsável: Gabriele de Quadros Lapischies
 def test_visualizar_pedido(page: Page) -> None:
     page.goto("https://local-eats-unisenac.vercel.app/static/login.html")
     page.get_by_role("textbox", name="teste@teste.com").fill("heber@gmail.com")
